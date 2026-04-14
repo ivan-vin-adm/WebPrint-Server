@@ -1,0 +1,6 @@
+Flask
+Pillow
+PyMuPDF
+pywin32
+comtypes
+waitress
